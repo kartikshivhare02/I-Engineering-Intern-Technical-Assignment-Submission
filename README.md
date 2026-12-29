@@ -151,6 +151,12 @@ Verified end-to-end against `Drive-Safe-Essential-Policy.pdf` and `Drive-Safe-Co
 | 6 | Zero Dep on Essential instead? | No — exclusive to Comprehensive | Essential / p1 / SECTION 3: OPTIONAL ADD-ONS ELIGIBILITY | `true` |
 | 7 | No Claim Bonus (NCB) after 3 yrs *(unsupported)* | Unavailable in provided policy documents | None (`source_quote: ""`, `is_supported: false`) | N/A |
 
+### Streamlit UI Screenshots
+
+![Drive-Safe App Home](screenshots/01_app_home.png)
+![Compulsory Deductible & 2200cc Follow-Up](screenshots/02_deductibles_followup.png)
+![Laptop Exclusion & Zero Depreciation on Essential](screenshots/03_exclusions_and_addons.png)
+
 ### Full Conversation Transcript (with Policy References & JSON Output)
 
 #### Turn 1
