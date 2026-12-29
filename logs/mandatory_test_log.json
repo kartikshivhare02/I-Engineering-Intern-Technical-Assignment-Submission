@@ -1,0 +1,107 @@
+[
+  {
+    "turn": 1,
+    "question": "Hi, I have a 1600cc car. What will my compulsory deductible be?",
+    "rewritten_query": "Hi, I have a 1600cc car. What will my compulsory deductible be?",
+    "structured_output": {
+      "reply": "For a private car with an engine capacity above 1500cc, your compulsory deductible is ₹2,000 per claim.",
+      "source_quote": "Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount)",
+      "is_supported": true
+    },
+    "policy_name": "Both",
+    "page_number": 1,
+    "section": "SECTION 2: DEDUCTIBLES & DISCOUNTS",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 2,
+    "question": "And what if it were a 2200cc car?",
+    "rewritten_query": "What is the compulsory deductible for a private car with an engine capacity of 2200cc?",
+    "structured_output": {
+      "reply": "For a private car with an engine capacity of 2200cc (which is above 1500cc), your compulsory deductible is ₹2,000 per claim.",
+      "source_quote": "Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount)",
+      "is_supported": true
+    },
+    "policy_name": "Both",
+    "page_number": 1,
+    "section": "SECTION 2: DEDUCTIBLES & DISCOUNTS",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 3,
+    "question": "Is there an option to reduce my annual premium?",
+    "rewritten_query": "Is there an option to reduce my annual premium?",
+    "structured_output": {
+      "reply": "Yes, you can choose a voluntary deductible at policy inception, which is an additional ₹2,500 per claim and provides a 10% discount on your annual own-damage premium.",
+      "source_quote": "Voluntary Deductible | Optional policyholder election at policy inception | Additional ₹2,500 per claim | 10% discount on annual own-damage premium",
+      "is_supported": true
+    },
+    "policy_name": "Both",
+    "page_number": 1,
+    "section": "SECTION 2: DEDUCTIBLES & DISCOUNTS",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 4,
+    "question": "If I choose the ₹2,500 voluntary deductible, would that be in addition to the compulsory deductible for my 2200cc car?",
+    "rewritten_query": "compulsory deductible and voluntary deductible interaction 2200cc car ₹2,500",
+    "structured_output": {
+      "reply": "Yes, if you choose the voluntary deductible, it is an additional ₹2,500 per claim on top of your compulsory deductible of ₹2,000 per claim for your 2200cc car.",
+      "source_quote": "Compulsory Deductible | Private cars with engine capacity above 1500cc | ₹2,000 per claim | Mandatory (No discount) ... Voluntary Deductible | Optional policyholder election at policy inception | Additional ₹2,500 per claim | 10% discount on annual own-damage premium",
+      "is_supported": true
+    },
+    "policy_name": "Both",
+    "page_number": 1,
+    "section": "SECTION 2: DEDUCTIBLES & DISCOUNTS",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 5,
+    "question": "Does the Comprehensive plan cover my laptop if someone breaks the window and steals it?",
+    "rewritten_query": "Comprehensive plan laptop theft broken window coverage",
+    "structured_output": {
+      "reply": "No, the Comprehensive plan does not cover laptops. The policy explicitly excludes the loss or theft of personal electronics, laptops, luggage, or valuables kept inside the vehicle.",
+      "source_quote": "Personal Belongings: Loss or theft of personal electronics, laptops, luggage, or valuables kept inside the vehicle.",
+      "is_supported": true
+    },
+    "policy_name": "Drive-Safe Comprehensive",
+    "page_number": 2,
+    "section": "SECTION 4: GENERAL EXCLUSIONS (NOT COVERED)",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 6,
+    "question": "Can I add Zero Depreciation to the Essential plan instead?",
+    "rewritten_query": "Zero Depreciation cover Essential plan addition eligibility",
+    "structured_output": {
+      "reply": "No, you cannot add Zero Depreciation to the Essential plan. Optional add-on covers (including Zero Depreciation Cover, Engine Protect, and Roadside Assistance) are NOT available with Drive-Safe Essential. Customers seeking add-on protection must upgrade to Drive-Safe Comprehensive.",
+      "source_quote": "Optional add-on covers (including Zero Depreciation Cover, Engine Protect, and Roadside Assistance) are NOT available with Drive-Safe Essential. Customers seeking add-on protection must upgrade to Drive-Safe Comprehensive.",
+      "is_supported": true
+    },
+    "policy_name": "Drive-Safe Essential",
+    "page_number": 1,
+    "section": "SECTION 3: OPTIONAL ADD-ONS ELIGIBILITY",
+    "quote_verified": true,
+    "verification_note": "Verbatim policy extract verified."
+  },
+  {
+    "turn": 7,
+    "question": "Does Drive-Safe offer a No Claim Bonus (NCB) discount after 3 claim-free years?",
+    "rewritten_query": "Does Drive-Safe offer a No Claim Bonus (NCB) discount after 3 claim-free years?",
+    "structured_output": {
+      "reply": "This information is not available in the provided policy documents.",
+      "source_quote": "",
+      "is_supported": false
+    },
+    "policy_name": "",
+    "page_number": null,
+    "section": "",
+    "quote_verified": false,
+    "verification_note": "Answer marked unsupported by the policy documents."
+  }
+]
